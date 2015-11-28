@@ -1,0 +1,2 @@
+# Cafe Software
+This is where we discuss anything having to do with the coding of the software (Toggle CMS) or any third party related software 9like browsers and rendering on them).  You can discuss the direction of the software or you can discuss the format of the overall information architecture of the platform, really just about anything as long as it is related to Toggle CMS and it is about software.
