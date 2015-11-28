@@ -1,0 +1,2 @@
+# The Philosophy of Toggle CMS
+There has to be a philosophy behind every great software.  So let's get one rolling.  I will come back here now and again to contribute, but basically this should start off talking about the bulkiness and bloatedness of modern CMSs like Joomla, Wordpress, Drupal and ELGG and the many difficulties of customization they present to those who are freestylin' it.  Freestyling is a real art and real art can be made that is also extremely lean and highly functional.  That is the aim of this philosophical consideration.
