@@ -1,0 +1,2 @@
+# Hardware Cafe
+This is where you discuss and consider anything having to do with hardware.  Servers, remote units, ICTs, ISTs, networks, routers, you name it as long as it has _something_ to do with Toggle CMS.  Yes, browsers belong in the Software Cafe :)
